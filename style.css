@@ -154,4 +154,8 @@ body {
         width: 100%;
         height: 60%;
     }
+
+    .photography .split-label {
+        font-size: 2.7rem;
+    }
 }
