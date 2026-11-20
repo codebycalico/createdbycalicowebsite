@@ -144,9 +144,22 @@ a {
     color: #c17f24;
 }
 
+.self-portrait img{
+    width: 35%;
+    float: right;
+}
+
 @media (max-width: 768px) {
     .photo-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+    .self-portrait {
+        display: flex;
+        justify-content: center;
+        float: none;
+    }
+    .self-portrait img{
+        width: 75%;
     }
 }
 
